@@ -1,0 +1,39 @@
+# ROS 2 workspace
+build/
+install/
+log/
+.colcon/
+**/__pycache__/
+*.pyc
+*.pyo
+*.so
+*.a
+*.out
+
+# Python env
+.venv/
+venv/
+
+# IDE/editor
+.vscode/
+.idea/
+.ipynb_checkpoints/
+
+# YOLO artifacts (학습 산출물/가중치)
+runs/
+wandb/
+*.pt
+*.pth
+*.onnx
+*.engine
+*.weights
+
+# (선택) 큰 데이터/미디어 — 필요하면 주석 처리해서 보존
+datasets/
+data/
+**/*.mp4
+**/*.avi
+**/*.mkv
+**/*.mov
+**/*.zip
+**/*.tar.gz
